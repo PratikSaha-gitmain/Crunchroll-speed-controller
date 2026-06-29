@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Crunchy Speed</string>
+    <string name="accessibility_desc">Detects when Crunchyroll is open to show the speed overlay.</string>
+</resources>
